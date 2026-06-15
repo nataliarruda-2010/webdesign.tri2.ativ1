@@ -1,0 +1,6 @@
+button {
+    border: 1px solid lightcoral;
+    background-color: coral;
+    border-radius: 5px;
+    cursor: pointer;
+}
